@@ -1,0 +1,6 @@
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#0b1626;font-family:Georgia,'Times New Roman',serif;color:#f5e9cf}
+#stage{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:10px;background:radial-gradient(1200px 600px at 50% 0%,#1d3557 0%,#0b1626 70%)}
+canvas{width:min(1280px,98vw);height:auto;aspect-ratio:16/9;border-radius:14px;box-shadow:0 24px 70px rgba(0,0,0,.65),0 0 0 3px #3a2c1c;cursor:crosshair;background:#87b5d6}
+#hint{font-size:15px;letter-spacing:.02em;color:#d8c9a3;text-align:center}
+#hint b{color:#ffd97a}
